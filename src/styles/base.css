@@ -1,0 +1,86 @@
+:root {
+  --walnut: #30251e;
+  --cream: #f5f0e8;
+  --beige: #d9c7ae;
+  --brown: #8a6a4e;
+  --char: #292724;
+  --white: #fff;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font:
+    16px/1.7 Manrope,
+    sans-serif;
+  color: var(--char);
+  background: var(--cream);
+}
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+  line-height: 1.15;
+}
+h1 {
+  font-size: clamp(40px, 6vw, 76px);
+  margin-bottom: 24px;
+}
+h2 {
+  font-size: clamp(28px, 4vw, 44px);
+  margin-bottom: 24px;
+}
+h3 {
+  font-size: 24px;
+  margin: 16px 0 8px;
+}
+p {
+  margin-bottom: 16px;
+  max-width: 64ch;
+}
+a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+ol {
+  padding-left: 24px;
+}
+img {
+  display: block;
+  max-width: 100%;
+  object-fit: cover;
+  background: var(--beige);
+}
+section,
+footer {
+  padding: 96px 6vw;
+}
+.white {
+  background: var(--white);
+}
+.dark {
+  background: var(--walnut);
+  color: var(--cream);
+}
+:focus-visible {
+  outline: 2px solid var(--brown);
+  outline-offset: 4px;
+}
+@media (max-width: 700px) {
+  section,
+  footer {
+    padding: 56px 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
