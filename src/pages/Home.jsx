@@ -4,6 +4,7 @@ import { products, services } from "../data";
 import Card from "../components/Card";
 import Split from "../components/Split";
 import Rows from "../components/Rows";
+import ProductSlider from "../components/ProductSlider";
 
 const reasons = [
   ["Made to order", "Sizes, layout and finish are agreed before we cut."],
@@ -41,6 +42,7 @@ export default function Home() {
         </p>
         <Link to="/about">Read about the company</Link>
       </Split>
+      <ProductSlider />
       <section className="white">
         <h2>Featured products</h2>
         <div className="grid">
