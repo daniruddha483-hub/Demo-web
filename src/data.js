@@ -1,21 +1,15 @@
 import img from './assets/images'
-const item = (name, category, image, price, text) => ({ name, category, image, price, text })
+const item = (name, category, image, text) => ({ name, category, image, price: null, text })
 export const products = [
-  item('Wooden Doors', 'Doors', img.door, '₹8,000', 'Solid and engineered wood doors for entrances and rooms.'),
-  item('Dining Tables', 'Furniture', img.dining, '₹12,000', 'Four to eight seaters, sized to your dining space.'),
-  item('Coffee Tables', 'Furniture', img.coffee, '₹4,500', 'Low tables with open shelves or drawers.'),
-  item('Beds and Bed Frames', 'Furniture', img.bed, '₹18,000', 'Sturdy frames with optional storage below.'),
-  item('Wooden Wardrobes', 'Storage', img.wardrobe, '₹15,000', 'Hinged or sliding wardrobes planned around what you store.'),
-  item('Kitchen Cabinets', 'Storage', img.kitchen, '₹1,200 per sq. ft.', 'Base, wall and tall units with moisture-resistant boards.'),
-  item('Wooden Shelves', 'Storage', img.shelf, '₹2,500', 'Wall-mounted and freestanding shelving.'),
-  item('Office Furniture', 'Furniture', img.office, '₹7,500', 'Desks, meeting tables and file storage.'),
-  item('Custom Furniture', 'Furniture', img.custom, null, 'A piece made from your drawing, photo or room measurements.'),
+  item('Modular Kitchens', 'Kitchens', img.kitchen, 'Organised cabinets that make good use of kitchen space.'),
+  item('Wardrobes', 'Wardrobes', img.wardrobe, 'Planned around your space, storage needs and taste.'),
+  item('Modular Wardrobes', 'Wardrobes', img.walnut, 'Flexible compartments, shelves and sections.'),
+  item('Modern Kitchen Cabinets', 'Kitchens', img.kitchen, 'Made to your measurements and design.'),
+  item('TV Units', 'Interiors', img.tv, 'Wall units with panelling and storage.'),
+  item('Under-stair Storage', 'Interiors', img.stairs, 'Cabinets and drawers fitted below the staircase.'),
 ]
 export const services = [
-  item('Custom Furniture Manufacturing', 'Services', img.carpentry, null, 'Design, build and finishing in our workshop.'),
-  item('Kitchen Woodwork', 'Services', img.bench, '₹1,200 per sq. ft.', 'Cabinets, shutters and drawer systems.'),
-  item('Interior Woodwork', 'Services', img.room, null, 'Panelling, partitions and built-ins.'),
-  item('Door and Frame Installation', 'Services', img.marking, '₹1,500', 'Measuring, fitting frames, hanging doors and hardware.'),
-  item('Furniture Restoration', 'Services', img.chisel, '₹2,000', 'Joint repair, sanding and refinishing.'),
-  item('Custom Measurements and Designs', 'Services', img.tools, '₹500', 'A site visit, measurements and a drawing to approve.'),
+  item('Design and Measurement', 'Services', img.open, 'We measure your space and prepare a suitable design.'),
+  item('Manufacturing and Finishing', 'Services', img.cnc, 'Cutting, assembly, finishing and quality checks.'),
+  item('Delivery and Installation', 'Services', img.walnut, 'Careful transport and fitting to the approved design.'),
 ]

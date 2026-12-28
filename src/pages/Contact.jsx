@@ -55,7 +55,7 @@ export default function Contact() {
             hello@oakandgrain.example
           </a>
         </p>
-        <p>Plot 14, Timber Market Road, Sample Nagar (demo address)</p>
+        <p>Yeyyadi, Mangalore</p>
         <p>
           Monday to Saturday, 9:30 am to 6:30 pm
           <br />

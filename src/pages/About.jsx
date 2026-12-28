@@ -1,63 +1,56 @@
 import img from "../assets/images";
 import Split from "../components/Split";
 import Rows from "../components/Rows";
+import AnimatedContent from "../components/AnimatedContent";
 
 const woods = [
-  [
-    "Teak",
-    "Durable and water resistant; used for doors and premium furniture.",
-  ],
-  ["Sheesham", "Dense with strong grain; used for tables and beds."],
-  ["Oak and walnut", "Used for visible surfaces and veneers."],
-  ["BWP plywood and MDF", "Stable boards for cabinets and wardrobes."],
+  ["Boards", "Chosen to suit each design and requirement."],
+  ["Fittings and handles", "Selected along with accessories for daily use."],
 ];
 const steps = [
-  "Measure the site and discuss use",
-  "Approve drawings, material and price",
-  "Season, cut and join",
-  "Sand and apply polish, oil or laminate",
-  "Inspect, deliver and fit",
+  "Collect your requirements",
+  "Measure the space",
+  "Prepare the design",
+  "Select materials",
+  "Cut, process and assemble",
+  "Finish and check quality",
+  "Transport and install",
 ];
 const values = [
-  ["Honest materials", "The quotation names every wood and board used."],
-  ["Clear pricing", "Changes are priced before they are made."],
-  ["Care after delivery", "We explain upkeep and take repair requests."],
+  ["Customer focus", "We aim to understand and meet your requirements."],
+  ["Quality", "We keep improving our products and finishing."],
+  ["Timely service", "Delivery and installation on time."],
+];
+const machines = [
+  ["Edge banding machine", img.edgeBander],
+  ["Panel saw", img.panelSaw],
+  ["Sliding table saw", img.slidingSaw],
+  ["CNC drilling machine", img.cnc],
 ];
 
 export default function About() {
   return (
     <>
       <Split
-        image={img.carving}
-        alt="Wood carving at a workshop table"
+        image={img.walnut}
+        alt="Walnut finish wardrobe frame"
         tone="hero"
       >
         <h1>About Oak & Grain</h1>
-        <p>
-          We are a woodworking company making custom furniture, doors, cabinets
-          and interior fittings.
-        </p>
+        <p>A furniture and interior manufacturer in Yeyyadi, Mangalore, established in 2025.</p>
       </Split>
       <section className="white cols">
-        <h2>Our story</h2>
+        <h2>Our vision</h2>
         <div>
-          <p>
-            Oak & Grain began as a small repair workshop. Customers who brought
-            in broken chairs started asking for new tables and shelves, and
-            made-to-order work became the core of the business.
-          </p>
-          <p>
-            Today we specialize in furniture and fitted woodwork for rooms where
-            standard sizes do not fit. We start with how a piece will be used,
-            and keep the design simple enough to repair.
-          </p>
+          <p>To become a trusted and innovative furniture and interior company with modern, customer-focused solutions.</p>
+          <p>Our team works together on every order, from the first discussion to final installation.</p>
         </div>
       </section>
       <section className="cols">
-        <h2>Wood and materials</h2>
+        <h2>Materials</h2>
         <Rows data={woods} />
       </section>
-      <Split image={img.marking} alt="Marking a wooden board" tone="dark">
+      <Split image={img.edgeBander} alt="Edge banding machine" tone="dark">
         <h2>Making and finishing</h2>
         <ol>
           {steps.map((s) => (
@@ -66,17 +59,27 @@ export default function About() {
         </ol>
       </Split>
       <Split
-        image={img.sideboard}
-        alt="Finished wooden sideboard"
+        image={img.open}
+        alt="Wardrobe compartments"
         flip
         tone="white"
       >
         <h2>Quality standards</h2>
         <p>
-          Before delivery we check that joints are tight, doors and drawers run
-          smoothly, edges are sealed and the finish is even.
+          Before delivery we check measurements, joints, finishing and overall product quality.
         </p>
       </Split>
+      <section className="white">
+        <h2>Our machines</h2>
+        <AnimatedContent className="machines" stagger={0.1} distance={40}>
+          {machines.map(([name, src]) => (
+            <figure key={name}>
+              <img src={src} alt={name} loading="lazy" />
+              <figcaption>{name}</figcaption>
+            </figure>
+          ))}
+        </AnimatedContent>
+      </section>
       <section className="cols">
         <h2>Our values</h2>
         <Rows data={values} />

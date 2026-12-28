@@ -3,14 +3,14 @@ import { products, services } from "../data";
 import Card from "../components/Card";
 
 const all = [...products, ...services];
-const filters = ["All", "Furniture", "Doors", "Storage", "Services"];
+const filters = ["All", "Kitchens", "Wardrobes", "Interiors", "Services"];
 
 export default function Products() {
   const [active, setActive] = useState("All");
   return (
     <section>
       <h1>Products and services</h1>
-      <p>Prices are demonstration starting prices.</p>
+      <p>Every item is priced after we measure your space.</p>
       <div className="filters">
         {filters.map((f) => (
           <button

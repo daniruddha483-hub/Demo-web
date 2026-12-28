@@ -3,33 +3,18 @@ import { products } from "../data";
 import Rows from "../components/Rows";
 
 const notes = {
-  "Wooden Doors": ["Shutter and polish", "Frame and hardware are extra"],
-  "Dining Tables": ["Table and finish", "Chairs are extra"],
-  "Coffee Tables": ["Table and finish", "Glass tops are extra"],
-  "Beds and Bed Frames": ["Frame and base", "Mattress and storage are extra"],
-  "Wooden Wardrobes": [
-    "Carcass, shutters, basic shelves",
-    "Mirrors and fittings are extra",
-  ],
-  "Kitchen Cabinets": [
-    "Carcass, shutters, basic hinges",
-    "Countertop and appliances are extra",
-  ],
-  "Wooden Shelves": [
-    "Shelves, brackets, finish",
-    "Special wall anchoring is extra",
-  ],
-  "Office Furniture": [
-    "One basic unit with finish",
-    "Chairs and wiring are extra",
-  ],
-  "Custom Furniture": ["Drawing, build and finish", "Quoted after discussion"],
+  "Modular Kitchens": ["Cabinets and shutters", "Countertop and appliances quoted separately"],
+  "Wardrobes": ["Frame, shutters, shelves", "Mirrors and fittings quoted separately"],
+  "Modular Wardrobes": ["Sections and shelves", "Accessories quoted separately"],
+  "Modern Kitchen Cabinets": ["Cabinets and shutters", "Hardware choice affects price"],
+  "TV Units": ["Unit and panelling", "Electrical work quoted separately"],
+  "Under-stair Storage": ["Drawers and cabinets", "Depends on staircase shape"],
 };
 const factors = [
-  ["Wood type", "Solid teak costs more than plywood or MDF."],
+  ["Materials", "The boards and fittings you choose change the cost."],
   ["Dimensions", "Larger pieces need more material and labour."],
-  ["Finish", "Polish, PU and laminate are priced differently."],
-  ["Design complexity", "Carving, curves and drawers add work."],
+  ["Finish", "Different finishes are priced differently."],
+  ["Design complexity", "Extra compartments and drawers add work."],
 ];
 
 export default function Prices() {
@@ -38,7 +23,7 @@ export default function Prices() {
       <section>
         <h1>Prices</h1>
         <p>
-          These are demonstration prices. Your final quotation depends on your
+          Every order is quoted after measurement. Your final quotation depends on your
           requirements. Taxes, transport and installation are quoted separately.
         </p>
         <div className="table">
