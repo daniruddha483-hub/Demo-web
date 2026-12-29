@@ -46,6 +46,7 @@ export default function Home() {
           </Link>
         </div>
       </ScrollExpand>
+
       <Split image={img.wardrobe} alt="White fitted wardrobe" flip>
         <h2>We build</h2>
         <RotatingText
